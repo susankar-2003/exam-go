@@ -1,0 +1,224 @@
+1. What is the total number of 4-digit natural numbers?
+
+মুঠ 4 অংকৰ স্বাভাৱিক সংখ্যাৰ সংখ্যা কিমান?
+A) 8999
+B) 9000
+C) 9001
+D) 9999
+Ans: B
+
+2. What is the difference between the largest 5-digit number and the smallest 5-digit number?
+
+আটাইতকৈ ডাঙৰ 5 অংকৰ সংখ্যা আৰু আটাইতকৈ সৰু 5 অংকৰ সংখ্যাৰ পাৰ্থক্য কিমান?
+A) 89999
+B) 88888
+C) 90000
+D) 89000
+Ans: A
+
+3. What is the sum of the prime numbers between 20 and 35?
+
+20 আৰু 35 ৰ ভিতৰত থকা মৌলিক সংখ্যাবোৰৰ যোগফল কিমান?
+A) 103
+B) 112
+C) 83
+D) 115
+Ans: C
+
+4. What is the value of (100^2 - 99^2)?
+
+(100^2 - 99^2) ৰ মান কিমান?
+A) 1
+B) 199
+C) 200
+D) 100
+Ans: B
+
+5. Simplify: (999 * 999 - 1) / 998.
+
+সৰল কৰা: (999 * 999 - 1) / 998।
+A) 998
+B) 999
+C) 1000
+D) 1001
+Ans: C
+
+6. If x + 1/x = 3, find the value of x^2 + 1/x^2.
+
+যদি x + 1/x = 3 হয়, তেন্তে x^2 + 1/x^2 ৰ মান নিৰ্ণয় কৰা।
+A) 7
+B) 9
+C) 11
+D) 6
+Ans: A
+
+7. If x + 1/x = 4, find the value of x^3 + 1/x^3.
+
+যদি x + 1/x = 4 হয়, তেন্তে x^3 + 1/x^3 ৰ মান নিৰ্ণয় কৰা।
+A) 52
+B) 64
+C) 76
+D) 48
+Ans: A
+
+8. Which number should be added to 231328 to make it a perfect square?
+
+231328 ৰ লগত কি সংখ্যা যোগ কৰিলে ই এটা পূৰ্ণ বৰ্গ সংখ্যা হ'ব?
+A) 3
+B) 4
+C) 33
+D) 21
+Ans: C
+
+9. What is the smallest number that should be subtracted from 1000 to make it a perfect square?
+
+1000 ৰ পৰা আটাইতকৈ সৰু কি সংখ্যা বিয়োগ কৰিলে ই এটা পূৰ্ণ বৰ্গ সংখ্যা হ'ব?
+A) 36
+B) 39
+C) 24
+D) 19
+Ans: B
+
+10. Find the average of the first 10 prime numbers.
+
+প্ৰথম 10 টা মৌলিক সংখ্যাৰ গড় নিৰ্ণয় কৰা।
+A) 12.9
+B) 13.1
+C) 12.5
+D) 13.5
+Ans: A
+
+11. The product of two numbers is 120 and the sum of their squares is 289. The sum of the two numbers is:
+
+দুটা সংখ্যাৰ গুণফল 120 আৰু সিহঁতৰ বৰ্গৰ যোগফল 289। সংখ্যা দুটাৰ যোগফল হ'ল:
+A) 23
+B) 17
+C) 169
+D) 25
+Ans: A
+
+12. A boy was asked to multiply a number by 25. He instead multiplied the number by 52 and got the answer 324 more than the correct answer. The number to be multiplied was:
+
+এজন ল’ৰাক এটা সংখ্যা 25 ৰে গুণ কৰিবলৈ কোৱা হৈছিল। ইয়াৰ পৰিৱৰ্তে সি সংখ্যাটোক 52 ৰে গুণ কৰিলে আৰু শুদ্ধ উত্তৰতকৈ 324 বেছি পালে। গুণ কৰিবলগীয়া সংখ্যাটো আছিল:
+A) 12
+B) 15
+C) 25
+D) 32
+Ans: A
+
+13. Find the value of 0.9 + 0.09 + 0.009 + 0.0009.
+
+0.9 + 0.09 + 0.009 + 0.0009 ৰ মান নিৰ্ণয় কৰা।
+A) 0.9999
+B) 0.999
+C) 0.9909
+D) 1.0
+Ans: A
+
+14. The sum of three consecutive multiples of 3 is 90. What is the largest multiple?
+
+3 ৰ তিনিটা ক্ৰমাগত গুণিতকৰ যোগফল 90। আটাইতকৈ ডাঙৰ গুণিতকটো কি?
+A) 27
+B) 30
+C) 33
+D) 36
+Ans: C
+
+15. How many factors of 2^4 * 3^3 * 5^2 are perfect squares?
+
+2^4 * 3^3 * 5^2 ৰ কিমানটা উৎপাদক পূৰ্ণ বৰ্গ সংখ্যা?
+A) 6
+B) 12
+C) 18
+D) 24
+Ans: B
+
+16. Find the number of factors of 100.
+
+100 ৰ উৎপাদকৰ সংখ্যা নিৰ্ণয় কৰা।
+A) 8
+B) 9
+C) 10
+D) 12
+Ans: B
+
+17. What is the sum of all factors of 12?
+
+12 ৰ সকলো উৎপাদকৰ যোগফল কিমান?
+A) 28
+B) 24
+C) 27
+D) 12
+Ans: A
+
+18. What is the arithmetic mean of first 100 natural numbers?
+
+প্ৰথম 100 টা স্বাভাৱিক সংখ্যাৰ গাণিতিক গড় কিমান?
+A) 50
+B) 50.5
+C) 51
+D) 100
+Ans: B
+
+19. If a number is doubled and 9 is added, the result is 35. What is the number?
+
+যদি এটা সংখ্যা দুগুণ কৰি 9 যোগ কৰা হয়, ফলাফল 35 হয়। সংখ্যাটো কি?
+A) 13
+B) 14
+C) 15
+D) 16
+Ans: A
+
+20. Which of the following is divisible by 15?
+
+তলৰ কোনটো 15 ৰে বিভাজ্য?
+A) 3052
+B) 2950
+C) 1735
+D) 2250
+Ans: D
+
+21. What is the unit digit of (23)^21 * (24)^22 * (26)^23?
+
+(23)^21 * (24)^22 * (26)^23 ৰ এককৰ অংকটো কিমান?
+A) 2
+B) 4
+C) 6
+D) 8
+Ans: D
+
+22. If a number is divided by 3, the remainder is 2. What is the remainder when the cube of this number is divided by 3?
+
+যদি এটা সংখ্যা 3 ৰে ভাগ কৰিলে ভাগশেষ 2 থাকে, তেন্তে এই সংখ্যাটোৰ ঘনক 3 ৰে ভাগ কৰিলে ভাগশেষ কিমান হ'ব?
+A) 0
+B) 1
+C) 2
+D) 3
+Ans: C
+
+23. The ratio of two numbers is 3:4 and their HCF is 4. What is their LCM?
+
+দুটা সংখ্যাৰ অনুপাত 3:4 আৰু সিহঁতৰ গ.সা.গু. 4। সিহঁতৰ ল.সা.গু. কিমান?
+A) 12
+B) 16
+C) 24
+D) 48
+Ans: D
+
+24. Find the largest 3-digit number which is divisible by 4, 5, and 6.
+
+4, 5 আৰু 6 ৰে বিভাজ্য আটাইতকৈ ডাঙৰ 3 অংকৰ সংখ্যাটো নিৰ্ণয় কৰা।
+A) 960
+B) 980
+C) 900
+D) 990
+Ans: A
+
+25. Which of the following numbers is a perfect square?
+
+তলৰ কোনটো সংখ্যা এটা পূৰ্ণ বৰ্গ সংখ্যা?
+A) 1225
+B) 1222
+C) 1223
+D) 1227
+Ans: A

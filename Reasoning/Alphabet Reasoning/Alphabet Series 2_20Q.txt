@@ -1,0 +1,159 @@
+1. Complete the series: A, B, D, G, K, ?
+
+A) O 
+B) P 
+C) Q 
+D) N 
+Ans: B
+
+2. Complete the series: Z, V, R, N, ?
+
+A) J 
+B) K 
+C) I 
+D) H 
+Ans: A
+
+3. Complete the series: BC, DE, FG, HI, ?
+
+A) JK 
+B) JL 
+C) KL 
+D) IJ 
+Ans: A
+
+4. Complete the series: C, G, K, O, ?
+
+A) R 
+B) S 
+C) T 
+D) Q 
+Ans: B
+
+5. Complete the series: A, D, G, J, ?
+
+A) L 
+B) M 
+C) N 
+D) K 
+Ans: B
+
+6. Complete the series: AB, DE, GH, JK, ?
+
+A) LM 
+B) MN 
+C) NO 
+D) OP 
+Ans: B
+
+7. Complete the series: Z, U, Q, N, ?
+
+A) K 
+B) L 
+C) M 
+D) J 
+Ans: B
+
+8. Complete the series: B, E, I, N, ?
+
+A) S 
+B) T 
+C) U 
+D) R 
+Ans: B
+
+9. Complete the series: A, C, F, H, K, ?
+
+A) L 
+B) M 
+C) N 
+D) O 
+Ans: B
+
+10. Complete the series: AA, BB, DD, GG, ?
+
+A) JJ 
+B) KK 
+C) LL 
+D) MM 
+Ans: B
+
+11. Complete the series: W, T, Q, N, ?
+
+A) J 
+B) K 
+C) L 
+D) M 
+Ans: B
+
+12. Complete the series: C, E, H, L, Q, ?
+
+A) U 
+B) V 
+C) W 
+D) X 
+Ans: C
+
+13. Complete the series: Z, W, T, Q, ?
+
+A) M 
+B) N 
+C) O 
+D) P 
+Ans: B
+
+14. Complete the series: AB, CDE, FGHI, ?
+
+A) JKLMN 
+B) JKLM 
+C) KLMNO 
+D) JKLOP 
+Ans: A
+
+15. Complete the series: B, D, H, N, ?
+
+A) U 
+B) V 
+C) W 
+D) T 
+Ans: B
+
+16. Complete the series: AZ, BY, CX, ?
+
+A) EV 
+B) DW 
+C) FU 
+D) HS 
+Ans: B
+
+17. Complete the series: A, E, J, N, S, ?
+
+A) W 
+B) V 
+C) X 
+D) U 
+Ans: A
+
+18. Complete the series: D, H, L, P, ?
+
+A) S 
+B) T 
+C) U 
+D) V 
+Ans: B
+
+19. Complete the series: ZA, YB, XC, WD, ?
+
+A) VE 
+B) UF 
+C) EV 
+D) VD 
+Ans: A
+
+20. Complete the series: A, C, E, G, I, ?
+
+A) J 
+B) K 
+C) L 
+D) M 
+Ans: B

@@ -1,0 +1,224 @@
+1. A, B, and C invested Rs. 25,600, Rs. 20,000, and Rs. 28,400 respectively. Find the ratio of their investments in simplest form.
+
+A, B, আৰু C এ ক্ৰমে 25,600 টকা, 20,000 টকা, আৰু 28,400 টকা বিনিয়োগ কৰে। তেওঁলোকৰ বিনিয়োগৰ সৰলতম অনুপাত নিৰ্ণয় কৰক।
+A) 64 : 50 : 71
+B) 32 : 25 : 35
+C) 64 : 50 : 70
+D) 60 : 50 : 71
+Ans: A
+
+2. A, B, and C invested capital in ratio 3 : 4 : 5 and received profits in ratio 6 : 8 : 15. Find the ratio of time for which capitals were invested.
+
+A, B, আৰু C এ 3 : 4 : 5 অনুপাতত মূলধন বিনিয়োগ কৰি 6 : 8 : 15 অনুপাতত লাভ পালে। সময়ৰ অনুপাত নিৰ্ণয় কৰক।
+A) 2 : 2 : 3
+B) 3 : 4 : 5
+C) 1 : 2 : 3
+D) 6 : 8 : 15
+Ans: A
+
+3. Three partners shared profit in ratio 5 : 7 : 8 for periods 14 months, 8 months and 7 months respectively. What was the ratio of their investments?
+
+তিনিজন অংশীদাৰে ক্ৰমে 14 মাহ, 8 মাহ আৰু 7 মাহৰ বাবে 5 : 7 : 8 অনুপাতত লাভ পালে। তেওঁলোকৰ বিনিয়োগৰ অনুপাত কিমান আছিল?
+A) 20 : 49 : 64
+B) 10 : 28 : 32
+C) 5 : 7 : 8
+D) 14 : 8 : 7
+Ans: A
+
+4. A puts in Rs. 2,000 and B puts in Rs. 3,000. At 4 months end, A advances Rs. 1,000 more and B withdraws Rs. 1,000. Find profit ratio at year end.
+
+A এ 2,000 টকা আৰু B এ 3,000 টকা দিয়ে। 4 মাহৰ পাছত A এ 1,000 টকা বঢ়ায় আৰু B এ 1,000 টকা তোলে। বছৰৰ অন্তত লাভৰ অনুপাত নিৰ্ণয় কৰক।
+A) 8 : 7
+B) 7 : 8
+C) 4 : 3
+D) 1 : 1
+Ans: A
+
+5. A and B invest Rs. 14,000 and Rs. 18,000. At end of 8 months, C joins with Rs. 24,000. If total annual profit is Rs. 25,200, find C's share.
+
+A আৰু B এ 14,000 আৰু 18,000 টকা বিনিয়োগ কৰে। 8 মাহৰ পাছত C এ 24,000 টকাৰে যোগ দিয়ে। বাৰ্ষিক মুঠ লাভ 25,200 টকা হ'লে C ৰ অংশ কিমান?
+A) Rs. 5,040 / 5,040 টকা
+B) Rs. 8,820 / 8,820 টকা
+C) Rs. 11,340 / 11,340 টকা
+D) Rs. 6,000 / 6,000 টকা
+Ans: A
+
+6. A and B invested Rs. 12,000 and Rs. 16,000. A gets 15% of total profit as salary. If total profit is Rs. 14,000, find A's total share.
+
+A আৰু B এ 12,000 আৰু 16,000 টকা বিনিয়োগ কৰে। A এ 15% দৰমহা পায়। মুঠ লাভ 14,000 টকা হ'লে A ৰ মুঠ অংশ কিমান?
+A) Rs. 7,200 / 7,200 টকা
+B) Rs. 6,800 / 6,800 টকা
+C) Rs. 5,100 / 5,100 টকা
+D) Rs. 8,000 / 8,000 টকা
+Ans: A
+
+7. A puts 12 cows for 6 months, B 15 cows for 4 months, and C 20 cows for 3 months. In what ratio should they split rent?
+
+A এ 6 মাহৰ বাবে 12 টা গৰু, B এ 4 মাহৰ বাবে 15 টা, আৰু C এ 3 মাহৰ বাবে 20 টা গৰু ৰাখে। ভাড়াটো কি অনুপাতত ভাগ কৰিব লাগিব?
+A) 6 : 5 : 5
+B) 12 : 15 : 20
+C) 3 : 2 : 1
+D) 4 : 5 : 6
+Ans: A
+
+8. A started business with Rs. 40,000. After 3 months B joined with Rs. 60,000 and after another 3 months C joined with Rs. 80,000. Find profit ratio at year end.
+
+A এ 40,000 টকাৰে ব্যৱসায় আৰম্ভ কৰে। 3 মাহ পাছত B এ 60,000 টকা আৰু পৰৱৰ্তী 3 মাহ পাছত C এ 80,000 টকাৰে যোগ দিয়ে। বছৰৰ অন্তত লাভৰ অনুপাত কিমান?
+A) 8 : 9 : 8
+B) 2 : 3 : 4
+C) 4 : 3 : 4
+D) 8 : 8 : 9
+Ans: A
+
+9. A, B, C started business with capitals in ratio 1/2 : 1/3 : 1/4. After 4 months, A withdraws half capital. If total profit is Rs. 13,200, find B's share.
+
+A, B, C এ 1/2 : 1/3 : 1/4 অনুপাতত মূলধন বিনিয়োগ কৰে। 4 মাহ পাছত A এ আধা মূলধন তোলে। মুঠ লাভ 13,200 টকা হ'লে B ৰ অংশ নিৰ্ণয় কৰক।
+A) Rs. 4,800 / 4,800 টকা
+B) Rs. 3,600 / 3,600 টকা
+C) Rs. 5,200 / 5,200 টকা
+D) Rs. 4,000 / 4,000 টকা
+Ans: A
+
+10. A invested Rs. 5,000 for 8 months and B invested some amount for 6 months. If B got 3/5 of total profit, how much did B invest?
+
+A এ 8 মাহৰ বাবে 5,000 টকা বিনিয়োগ কৰে আৰু B এ 6 মাহৰ বাবে কিছু ধন বিনিয়োগ কৰে। B এ 3/5 অংশ লাভ পালে B ৰ বিনিয়োগ কিমান আছিল?
+A) Rs. 8,000 / 8,000 টকা
+B) Rs. 10,000 / 10,000 টকা
+C) Rs. 12,000 / 12,000 টকা
+D) Rs. 15,000 / 15,000 টকা
+Ans: B
+
+11. Capital of A is double that of B and capital of B is triple that of C. If annual profit is Rs. 20,000, find B's share.
+
+A ৰ মূলধন B ৰ দুগুণ আৰু B ৰ মূলধন C ৰ তিনিগুণ। বাৰ্ষিক লাভ 20,000 টকা হ'লে B ৰ অংশ নিৰ্ণয় কৰক।
+A) Rs. 6,000 / 6,000 টকা
+B) Rs. 12,000 / 12,000 টকা
+C) Rs. 2,000 / 2,000 টকা
+D) Rs. 4,000 / 4,000 টকা
+Ans: A
+
+12. A invested Rs. 32,000 for 4 months and B remained for 8 months. Total profit Rs. 7,000, B received Rs. 5,000. How much did B invest?
+
+A এ 4 মাহৰ বাবে 32,000 টকা বিনিয়োগ কৰে আৰু B 8 মাহ থাকে। মুঠ লাভ 7,000 টকাৰ ভিতৰত B এ 5,000 টকা পালে B এ কিমান বিনিয়োগ কৰিছিল?
+A) Rs. 40,000 / 40,000 টকা
+B) Rs. 35,000 / 35,000 টকা
+C) Rs. 30,000 / 30,000 টকা
+D) Rs. 45,000 / 45,000 টকা
+Ans: A
+
+13. Three partners A, B, and C put Rs. 8,000, Rs. 10,000 and Rs. 12,000 in a business. If A gets Rs. 1,600 as profit, find total profit.
+
+তিনিজন অংশীদাৰ A, B, C এ 8,000 টকা, 10,000 টকা আৰু 12,000 টকা বিনিয়োগ কৰে। A এ 1,600 টকা লাভ পালে মুঠ লাভ নিৰ্ণয় কৰক।
+A) Rs. 6,000 / 6,000 টকা
+B) Rs. 5,000 / 5,000 টকা
+C) Rs. 7,500 / 7,500 টকা
+D) Rs. 4,800 / 4,800 টকা
+Ans: A
+
+14. A puts Rs. 1000 and B puts Rs. 2000. At 6 months end, A withdraws half his capital. Find ratio of profits at end of year.
+
+A এ 1000 টকা আৰু B এ 2000 টকা বিনিয়োগ কৰে। 6 মাহৰ পাছত A এ আধা মূলধন তোলে। বছৰৰ অন্তত লাভৰ অনুপাত নিৰ্ণয় কৰক।
+A) 1 : 2
+B) 3 : 8
+C) 3 : 4
+D) 1 : 4
+Ans: B
+
+15. A's capital is Rs. 10,000. Out of total profit of Rs. 1,000, A gets Rs. 500 and B gets Rs. 300. Find C's capital.
+
+A ৰ মূলধন 10,000 টকা। 1,000 টকা মুঠ লাভৰ ভিতৰত A এ 500 টকা আৰু B এ 300 টকা পালে C ৰ মূলধন কিমান?
+A) Rs. 4,000 / 4,000 টকা
+B) Rs. 6,000 / 6,000 টকা
+C) Rs. 2,000 / 2,000 টকা
+D) Rs. 5,000 / 5,000 টকা
+Ans: A
+
+16. Check the investment pie chart provided for Q66. What is the ratio of A's investment to C's investment? [IMG: investment_q66.png]
+
+প্রশ্ন 66 ৰ বাবে দিয়া বিনিয়োগ পাই চার্টটো চাওক। A ৰ বিনিয়োগ আৰু C ৰ বিনিয়োগৰ অনুপাত কিমান? [IMG: investment_q66.png]
+A) 3 : 2
+B) 5 : 2
+C) 3 : 5
+D) 2 : 3
+Ans: A
+
+17. A and B start business with Rs. 50,000 and Rs. 60,000. After 6 months B leaves and C joins with Rs. 70,000. Find profit ratio A : B : C at year end.
+
+A আৰু B এ 50,000 আৰু 60,000 টকাৰে ব্যৱসায় আৰম্ভ কৰে। 6 মাহ পাছত B এৰে আৰু C এ 70,000 টকাৰে যোগ দিয়ে। বছৰৰ অন্তত লাভৰ অনুপাত কিমান?
+A) 10 : 6 : 7
+B) 5 : 6 : 7
+C) 12 : 6 : 7
+D) 10 : 7 : 6
+Ans: A
+
+18. A, B and C share profits in ratio 1/3 : 1/4 : 5/12. If C's share is Rs. 2,500, find total profit.
+
+A, B আৰু C এ 1/3 : 1/4 : 5/12 অনুপাতত লাভ ভাগ কৰে। C ৰ অংশ 2, 500 টকা হ'লে মুঠ লাভ নিৰ্ণয় কৰক।
+A) Rs. 6,000 / 6,000 টকা
+B) Rs. 5,000 / 5,000 টকা
+C) Rs. 7,200 / 7,200 টকা
+D) Rs. 4,800 / 4,800 টকা
+Ans: A
+
+19. A and B start business investing Rs. 15,000 and Rs. 20,000. If B's share in profit is Rs. 4,000, find total profit.
+
+A আৰু B এ 15,000 আৰু 20,000 টকা বিনিয়োগ কৰে। লাভত B ৰ অংশ 4,000 টকা হ'লে মুঠ লাভ নিৰ্ণয় কৰক।
+A) Rs. 7,000 / 7,000 টকা
+B) Rs. 6,000 / 6,000 টকা
+C) Rs. 8,000 / 8,000 টকা
+D) Rs. 7,500 / 7,500 টকা
+Ans: A
+
+20. A invests Rs. 8,000 for 8 months and B invests Rs. 6,000 for 12 months. Ratio of their profit is:
+
+A এ 8 মাহৰ বাবে 8,000 টকা আৰু B এ 12 মাহৰ বাবে 6,000 টকা বিনিয়োগ কৰে। তেওঁলোকৰ লাভৰ অনুপাত:
+A) 8 : 9
+B) 4 : 3
+C) 1 : 1
+D) 9 : 8
+Ans: A
+
+21. A's capital is 1/3 of total capital, B's capital equals A's and C's capital together. What is the ratio of capitals of A, B, and C?
+
+A ৰ মূলধন মুঠ মূলধনৰ 1/3, B ৰ মূলধন A আৰু C ৰ মূলধনৰ সমষ্টিৰ সমান। A, B, C ৰ মূলধনৰ অনুপাত কিমান?
+A) 2 : 3 : 1
+B) 1 : 2 : 3
+C) 3 : 2 : 1
+D) 2 : 1 : 3
+Ans: A
+
+22. A and B enter partnership with Rs. 9,000 and Rs. 12,000. After 6 months C joins with Rs. 18,000. What is C's share in total profit Rs. 27,000?
+
+A আৰু B এ 9,000 আৰু 12,000 টকা বিনিয়োগ কৰে। 6 মাহ পাছত C এ 18,000 টকাৰে যোগ দিয়ে। 27,000 টকা মুঠ লাভত C ৰ অংশ কিমান?
+A) Rs. 8,100 / 8,100 টকা
+B) Rs. 10,800 / 10,800 টকা
+C) Rs. 9,000 / 9,000 টকা
+D) Rs. 7,500 / 7,500 টকা
+Ans: A
+
+23. Three partners A, B, C invested Rs. 40,000, Rs. 38,000 and Rs. 42,000 respectively. Out of total profit Rs. 60,000, find B's share.
+
+তিনিজন অংশীদাৰ A, B, C এ ক্ৰমে 40,000, 38,000 আৰু 42,000 টকা বিনিয়োগ কৰে। 60,000 টকা মুঠ লাভৰ ভিতৰত B ৰ অংশ নিৰ্ণয় কৰক।
+A) Rs. 19,000 / 19,000 টকা
+B) Rs. 20,000 / 20,000 টকা
+C) Rs. 21,000 / 21,000 টকা
+D) Rs. 18,000 / 18,000 টকা
+Ans: A
+
+24. A invests Rs. 20,000 and B Rs. 30,000. A gets 15% profit for management, rest divided in capital ratio. Total profit Rs. 10,000, find A's share.
+
+A এ 20,000 আৰু B এ 30,000 টকা বিনিয়োগ কৰে। A এ পৰিচালনাৰ বাবে 15% লাভ পায়, বাকী মূলধন অনুপাতত ভাগ হয়। মুঠ লাভ 10,000 টকা হ'লে A ৰ অংশ কিমান?
+A) Rs. 4,900 / 4,900 টকা
+B) Rs. 5,100 / 5,100 টকা
+C) Rs. 3,400 / 3,400 টকা
+D) Rs. 4,500 / 4,500 টকা
+Ans: A
+
+25. A's capital share is 1/4th and B's share is 1/3rd. Remaining belongs to C. Find ratio of profit shares of A, B, and C.
+
+A ৰ মূলধন 1/4 আৰু B ৰ 1/3 অংশ। বাকী মূলধন C ৰ। A, B, আৰু C ৰ লাভৰ অংশৰ অনুপাত নিৰ্ণয় কৰক।
+A) 3 : 4 : 5
+B) 4 : 3 : 5
+C) 1 : 2 : 3
+D) 2 : 3 : 4
+Ans: A

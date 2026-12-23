@@ -1,0 +1,224 @@
+1. The product of two numbers is 2028 and their HCF is 13. How many such pairs of numbers are possible?
+
+দুটা সংখ্যাৰ গুণফল 2028 আৰু সিহঁতৰ গ.সা.গু. 13। এনে ধৰণৰ কেইজোৰা সংখ্যা সম্ভৱ?
+A) 1
+B) 2
+C) 3
+D) 4
+Ans: B
+
+2. The sum of two numbers is 528 and their HCF is 33. How many such pairs of numbers are possible?
+
+দুটা সংখ্যাৰ যোগফল 528 আৰু সিহঁতৰ গ.সা.গু. 33। এনে ধৰণৰ কেইজোৰা সংখ্যা সম্ভৱ?
+A) 2
+B) 3
+C) 4
+D) 5
+Ans: C
+
+3. Four bells ring together at 12:00 PM. They ring at intervals of 6, 8, 12, and 18 seconds respectively. How many times will they ring together in 6 minutes?
+
+চাৰিখন ঘণ্টা দুপৰীয়া 12:00 বজাত একেলগে বাজে। সিহঁত ক্ৰমান্বয়ে 6, 8, 12, আৰু 18 ছেকেণ্ডৰ ব্যৱধানত বাজে। 6 মিনিটৰ ভিতৰত সিহঁত কেইবাৰ একেলগে বাজিব?
+A) 5 times / 5 বার
+B) 6 times / 6 বার
+C) 7 times / 7 বার
+D) 8 times / 8 বার
+Ans: B
+
+4. Three traffic signals change after 48 seconds, 72 seconds, and 108 seconds respectively. If they change simultaneously at 8:20:00 AM, at what time will they change together next?
+
+তিনিটা ট্ৰেফিক চিগনেল ক্ৰমান্বয়ে 48 ছেকেণ্ড, 72 ছেকেণ্ড, আৰু 108 ছেকেণ্ডৰ পিছত সলনি হয়। যদি সিহঁত ৰাতিপুৱা 8:20:00 বজাত একেলগে সলনি হয়, তেন্তে পৰৱৰ্তী সময়ত কেইবজাত একেলগে সলনি হ'ব?
+A) 8:25:12 AM / ৰাতিপুৱা 8:25:12
+B) 8:27:12 AM / ৰাতিপুৱা 8:27:12
+C) 8:28:12 AM / ৰাতিপুৱা 8:28:12
+D) 8:30:00 AM / ৰাতিপুৱা 8:30:00
+Ans: B
+
+5. Find the greatest length which can be used to measure exactly the lengths 7 m, 3 m 85 cm, and 12 m 95 cm.
+
+7 মিটাৰ, 3 মিটাৰ 85 চেমি, আৰু 12 মিটাৰ 95 চেমি দৈৰ্ঘ্যক সঠিকভাৱে জুখিব পৰা আটাইতকৈ ডাঙৰ দৈৰ্ঘ্যটো নিৰ্ণয় কৰা।
+A) 15 cm / 15 চেমি
+B) 25 cm / 25 চেমি
+C) 35 cm / 35 চেমি
+D) 42 cm / 42 চেমি
+Ans: C
+
+6. A rectangular courtyard 3.78 m long and 5.25 m broad is to be paved exactly with square tiles, all of the same size. What is the largest possible size of each tile?
+
+3.78 মিটাৰ দীঘল আৰু 5.25 মিটাৰ বহল এখন আয়তাকাৰ চোতালত একে জোখৰ বৰ্গাকাৰ টাইলেৰে ঢাকিব লাগে। প্ৰতিটো টাইলৰ সৰ্বোচ্চ সম্ভাৱ্য জোখ কিমান হ'ব?
+A) 14 cm / 14 চেমি
+B) 21 cm / 21 চেমি
+C) 35 cm / 35 চেমি
+D) 42 cm / 42 চেমি
+Ans: B
+
+7. Find the minimum number of square tiles required to pave a floor 15 m 17 cm long and 9 m 2 cm broad.
+
+15 মিটাৰ 17 চেমি দীঘল আৰু 9 মিটাৰ 2 চেমি বহল চালি এখনত লগাব পৰা নূন্যতম বৰ্গাকাৰ টাইলৰ সংখ্যা নিৰ্ণয় কৰা।
+A) 814
+B) 840
+C) 820
+D) 800
+Ans: A
+
+8. Find the least number which when divided by 12, 16, 24, and 36 leaves remainders 7, 11, 19, and 31 respectively.
+
+12, 16, 24, আৰু 36 ৰে ভাগ কৰিলে ক্ৰমান্বয়ে 7, 11, 19, আৰু 31 অৱশিষ্ট থকা আটাইতকৈ সৰু সংখ্যাটো নিৰ্ণয় কৰা।
+A) 139
+B) 144
+C) 149
+D) 154
+Ans: A
+
+9. Find the greatest number which divides 62, 132, and 237 to leave the same remainder in each case.
+
+62, 132, আৰু 237 ক ভাগ কৰিলে প্ৰতিটো ক্ষেত্ৰতে একে অৱশিষ্ট থকা আটাইতকৈ ডাঙৰ সংখ্যাটো নিৰ্ণয় কৰা।
+A) 15
+B) 25
+C) 35
+D) 45
+Ans: C
+
+10. The HCF and LCM of two numbers are 11 and 385 respectively. If one number is 77, find the other number.
+
+দুটা সংখ্যাৰ গ.সা.গু. আৰু ল.সা.গু. ক্ৰমান্বয়ে 11 আৰু 385। যদি এটা সংখ্যা 77 হয়, তেন্তে আনটো সংখ্যা নিৰ্ণয় কৰা।
+A) 45
+B) 55
+C) 65
+D) 75
+Ans: B
+
+11. The LCM of two numbers is 495 and their HCF is 5. If the sum of the numbers is 100, find their difference.
+
+দুটা সংখ্যাৰ ল.সা.গু. 495 আৰু গ.সা.গু. 5। যদি সংখ্যা দুটাৰ যোগফল 100 হয়, তেন্তে সিহঁতৰ পাৰ্থক্য নিৰ্ণয় কৰা।
+A) 10
+B) 15
+C) 20
+D) 25
+Ans: A
+
+12. Find the HCF of 1.2 and 0.12.
+
+1.2 আৰু 0.12 ৰ গ.সা.গু. নিৰ্ণয় কৰা।
+A) 0.012
+B) 0.12
+C) 1.2
+D) 12
+Ans: B
+
+13. Find the LCM of 0.6, 1.8, and 0.36.
+
+0.6, 1.8, আৰু 0.36 ৰ ল.সা.গু. নিৰ্ণয় কৰা।
+A) 1.8
+B) 3.6
+C) 18
+D) 0.18
+Ans: A
+
+14. If the HCF of 65 and 117 is expressible in the form 65m - 117, then the value of m is:
+
+যদি 65 আৰু 117 ৰ গ.সা.গু. ক 65m - 117 ৰূপত প্ৰকাশ কৰিব পাৰি, তেন্তে m ৰ মান হ'ব:
+A) 1
+B) 2
+C) 3
+D) 4
+Ans: B
+
+15. What is the smallest number which when increased by 5 is completely divisible by 12, 18, and 24?
+
+আটাইতকৈ সৰু সংখ্যাটো কি যাক 5 যোগ কৰিলে 12, 18, আৰু 24 ৰে সম্পূৰ্ণৰূপে বিভাজ্য হয়?
+A) 67
+B) 72
+C) 77
+D) 82
+Ans: A
+
+16. What is the smallest number which when diminished by 7 is divisible by 12, 16, 18, 21, and 28?
+
+আটাইতকৈ সৰু সংখ্যাটো কি যাৰ পৰা 7 বিয়োগ কৰিলে 12, 16, 18, 21, আৰু 28 ৰে বিভাজ্য হয়?
+A) 1001
+B) 1008
+C) 1015
+D) 1022
+Ans: C
+
+17. Find the largest 3-digit number which leaves remainder 2 when divided by 4, 7, and 10.
+
+4, 7, আৰু 10 ৰে ভাগ কৰিলে 2 অৱশিষ্ট থকা 3 টা অংকৰ আটাইতকৈ ডাঙৰ সংখ্যাটো নিৰ্ণয় কৰা।
+A) 978
+B) 980
+C) 982
+D) 984
+Ans: C
+
+18. Three runners run along a circular track of 12 km at speeds of 3 km/h, 7 km/h, and 13 km/h. After how much time will they meet at the starting point?
+
+তিনিজন দৌৰবিদ 12 কিমিৰ এটা বৃত্তাকাৰ ট্ৰেকত ক্ৰমান্বয়ে 3 কিমি/ঘণ্টা, 7 কিমি/ঘণ্টা, আৰু 13 কিমি/ঘণ্টা বেগত দৌৰে। কেইঘণ্টাৰ পিছত সিহঁত যাত্ৰাৰ আৰম্ভণি স্থানত লগ হ'ব?
+A) 12 hours / 12 ঘণ্টা
+B) 24 hours / 24 ঘণ্টা
+C) 36 hours / 36 ঘণ্টা
+D) 48 hours / 48 ঘণ্টা
+Ans: A
+
+19. Find the HCF of (2^3 * 3^2 * 5), (2^2 * 3^3 * 5^2), and (2^4 * 3 * 5^3 * 7).
+
+(2^3 * 3^2 * 5), (2^2 * 3^3 * 5^2), আৰু (2^4 * 3 * 5^3 * 7) ৰ গ.সা.গু. নিৰ্ণয় কৰা।
+A) 30
+B) 60
+C) 120
+D) 180
+Ans: B
+
+20. Two containers contain 145 litres and 203 litres of milk respectively. Find the maximum capacity of a container which can measure the milk of both containers in exact number of times.
+
+দুটা পাত্ৰত ক্ৰমান্বয়ে 145 লিটাৰ আৰু 203 লিটাৰ গাখীৰ আছে। দুয়োটা পাত্ৰৰ গাখীৰ সম্পূৰ্ণ জোখত জুখিব পৰা পাত্ৰ এটাৰ সৰ্বোচ্চ ধাৰণ ক্ষমতা নিৰ্ণয় কৰা।
+A) 19 litres / 19 লিটাৰ
+B) 23 litres / 23 লিটাৰ
+C) 29 litres / 29 লিটাৰ
+D) 31 litres / 31 লিটাৰ
+Ans: C
+
+21. Find the HCF of 513, 1134, and 1215.
+
+513, 1134, আৰু 1215 ৰ গ.সা.গু. নিৰ্ণয় কৰা।
+A) 9
+B) 18
+C) 27
+D) 36
+Ans: C
+
+22. Find the LCM of 16, 24, 36, and 54.
+
+16, 24, 36, আৰু 54 ৰ ল.সা.গু. নিৰ্ণয় কৰা।
+A) 216
+B) 432
+C) 864
+D) 1080
+Ans: B
+
+23. The product of two numbers is 4107. If the HCF of these numbers is 37, then the greater number is:
+
+দুটা সংখ্যাৰ গুণফল 4107। যদি এই সংখ্যা কেইটাৰ গ.সা.গু. 37 হয়, তেন্তে ডাঙৰ সংখ্যাটো হ'ল:
+A) 111
+B) 185
+C) 259
+D) 333
+Ans: A
+
+24. Three numbers are in the ratio 1:2:3 and their HCF is 12. The numbers are:
+
+তিনিটা সংখ্যাৰ অনুপাত 1:2:3 আৰু সিহঁতৰ গ.সা.গু. 12। সংখ্যা কেইটা হ'ল:
+A) 6, 12, 18
+B) 12, 24, 36
+C) 24, 48, 72
+D) 12, 36, 48
+Ans: B
+
+25. Find the greatest number that will divide 1305, 4665, and 6905, leaving the same remainder in each case.
+
+1305, 4665, আৰু 6905 ক ভাগ কৰিলে প্ৰতিটো ক্ষেত্ৰতে একে অৱশিষ্ট থকা আটাইতকৈ ডাঙৰ সংখ্যাটো নিৰ্ণয় কৰা।
+A) 1120
+B) 1150
+C) 1200
+D) 1220
+Ans: A

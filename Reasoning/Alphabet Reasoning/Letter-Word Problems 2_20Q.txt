@@ -1,0 +1,158 @@
+1. In the word "BREAKTHROUGH", if all the vowels are removed, which letter will be 5th from the right end?
+
+A) K 
+B) T 
+C) H 
+D) R 
+Ans: B
+
+2. If the letters of the word "VERTICAL" are arranged alphabetically, how many letters will remain unchanged in their position?
+
+A) None
+B) One 
+C) Two 
+D) Three Ans: A
+
+3. How many meaningful English words can be formed using the 2nd, 4th, and 6th letters of the word "SILENT"?
+
+A) One 
+B) Two 
+C) Three 
+D) None 
+Ans: A
+
+4. If each consonant in the word "EXAMINATION" is replaced by the previous letter in the English alphabet, how many consonants will be there in the new word?
+
+A) 3
+B) 4
+C) 5
+D) 6
+Ans: C
+
+5. If the second half of the word "TRANSFORM" is written in reverse order, which letter will be 3rd from the right end?
+
+A) M
+B) R
+C) O
+D) F
+Ans: C
+
+6. Which of the following words CANNOT be formed using the letters of the word "CORRESPONDENT"?
+
+A) SPEED
+B) RESPOND
+C) CORRECT
+D) PRESENT
+Ans: C
+
+7. How many meaningful English words can be formed using the letters 'N', 'O', 'W' using each letter only once?
+
+A) One
+B) Two 
+C) Three 
+D) Four 
+Ans: C
+
+8. If the order of letters in the word "GOVERNMENT" is reversed, which letter will be 4th to the left of the 5th letter from the right end?
+
+A) E 
+B) M 
+C) N 
+D) T 
+Ans: C
+
+9. If in the word "SIGNATURE", all vowels are changed to the next letter and consonants are changed to the previous letter, how many vowels appear in the new arrangement?
+
+A) None 
+B) One 
+C) Two 
+D) Three 
+Ans: A
+
+10. If the letters of the word "SMART" are arranged in alphabetical order, which letter will be in the middle?
+
+A) A 
+B) M 
+C) R 
+D) S 
+Ans: C
+
+11. Which of the following words can be formed using the letters of the word "THUNDERSTORM"?
+
+A) HUNTER 
+B) MASTER 
+C) REMOTE 
+D) MODEM 
+Ans: A
+
+12. How many meaningful English words can be formed using the letters 'L', 'I', 'P', 'S' using each letter only once?
+
+A) One 
+B) Two 
+C) Three 
+D) Four 
+Ans: C
+
+13. If the 1st and 2nd letters, 3rd and 4th letters, 5th and 6th letters of the word "BIOLOGY" are interchanged, which letter will be 6th from the left?
+
+A) L 
+B) G 
+C) O 
+D) Y 
+Ans: C
+
+14. Which word CANNOT be formed using the letters of the word "UNIVERSAL"?
+
+A) RIVER 
+B) LIVER 
+C) REAL 
+D) ALIVE 
+Ans: A
+
+15. If all the vowels in the word "EDUCATION" are arranged first alphabetically followed by consonants alphabetically, what will be the 4th letter from the right end?
+
+A) U 
+B) C 
+C) D 
+D) N 
+Ans: B
+
+16. How many meaningful English words can be formed using the letters 'S', 'T', 'O', 'P' using each letter only once?
+
+A) Two 
+B) Three 
+C) Four 
+D) More than four 
+Ans: D
+
+17. If the word "PROBLEM" is written in reverse order, which letter will be 3rd from the right end?
+
+A) O 
+B) B 
+C) L 
+D) R 
+Ans: A
+
+18. Which of the following words CANNOT be formed using the letters of the word "KNOWLEDGE"?
+
+A) GOLD 
+B) KNEE 
+C) GARDEN 
+D) LODGE 
+Ans: C
+
+19. If the letters of the word "PEACE" are arranged in alphabetical order, which letter will be in the middle?
+
+A) A 
+B) C 
+C) E 
+D) P 
+Ans: C
+
+20. If all the vowels in the word "TRIANGLE" are replaced with their immediate next letters in the English alphabet, how many vowels will be present in the new word?
+
+A) None 
+B) One 
+C) Two 
+D) Three 
+Ans: A

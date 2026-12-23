@@ -1,0 +1,224 @@
+1. How many digits are used in numbering a book containing 100 pages?
+
+100 পৃষ্ঠা থকা এখন কিতাপত পৃষ্ঠা নম্বৰ লিখিবলৈ মুঠ কিমানটা অংক ব্যৱহাৰ কৰা হয়?
+A) 189
+B) 192
+C) 200
+D) 195
+Ans: B
+
+2. The product of two consecutive positive integers is always divisible by:
+
+দুটা ক্ৰমাগত ধনাত্নক অখণ্ড সংখ্যাৰ গুণফল সদায় কাৰ দ্বাৰা বিভাজ্য?
+A) 2
+B) 3
+C) 4
+D) 6
+Ans: A
+
+3. The product of three consecutive positive integers is always divisible by:
+
+তিনিটা ক্ৰমাগত ধনাত্নক অখণ্ড সংখ্যাৰ গুণফল সদায় কাৰ দ্বাৰা বিভাজ্য?
+A) 4
+B) 6
+C) 8
+D) 12
+Ans: B
+
+4. If 1^3 + 2^3 + ... + 10^3 = 3025, then what is the value of 2^3 + 4^3 + ... + 20^3?
+
+যদি 1^3 + 2^3 + ... + 10^3 = 3025 হয়, তেন্তে 2^3 + 4^3 + ... + 20^3 ৰ মান কিমান?
+A) 6050
+B) 12100
+C) 24200
+D) 48400
+Ans: C
+
+5. Find the maximum value of n such that 2^n divides 20! completely.
+
+n ৰ সৰ্বোচ্চ মান নিৰ্ণয় কৰা যাতে 2^n এ 20! ক সম্পূৰ্ণৰূপে ভাগ কৰিব পাৰে।
+A) 18
+B) 15
+C) 12
+D) 10
+Ans: A
+
+6. What is the remainder when (2^31) is divided by 5?
+
+(2^31) ক 5 ৰে ভাগ কৰিলে ভাগশেষ কিমান হ’ব?
+A) 1
+B) 2
+C) 3
+D) 4
+Ans: C
+
+7. Which of the following numbers is divisible by 11?
+
+তলৰ কোনটো সংখ্যা 11 ৰে বিভাজ্য?
+A) 2865423
+B) 2865425
+C) 1331000
+D) 9081726
+Ans: C
+
+8. What is the smallest number by which 1800 must be multiplied to make it a perfect cube?
+
+1800 ক এটা পূৰ্ণ ঘন সংখ্যা কৰিবলৈ আটাইতকৈ সৰু কি সংখ্যাৰে গুণ কৰিব লাগিব?
+A) 2
+B) 3
+C) 12
+D) 15
+Ans: D
+
+9. What is the smallest number by which 3600 must be divided to make it a perfect cube?
+
+3600 ক এটা পূৰ্ণ ঘন সংখ্যা কৰিবলৈ আটাইতকৈ সৰু কি সংখ্যাৰে ভাগ কৰিব লাগিব?
+A) 9
+B) 45
+C) 50
+D) 450
+Ans: D
+
+10. Find the least number which when divided by 6, 7, 8, 9 and 12 leaves the remainder 1 in each case.
+
+আটাইতকৈ সৰু সংখ্যাটো নিৰ্ণয় কৰা যিটোক 6, 7, 8, 9 আৰু 12 ৰে ভাগ কৰিলে প্ৰতিটো ক্ষেত্ৰতে 1 ভাগশেষ থাকে।
+A) 504
+B) 505
+C) 503
+D) 1009
+Ans: B
+
+11. What is the unit digit of (1234)^102 + (1234)^103?
+
+(1234)^102 + (1234)^103 ৰ এককৰ অংকটো কিমান?
+A) 0
+B) 2
+C) 4
+D) 6
+Ans: A
+
+12. How many numbers between 1 and 100 are divisible by both 3 and 4?
+
+1 আৰু 100 ৰ ভিতৰত কিমানটা সংখ্যা 3 আৰু 4 দুয়োৰে দ্বাৰা বিভাজ্য?
+A) 8
+B) 7
+C) 9
+D) 10
+Ans: A
+
+13. The sum of two numbers is 25 and their difference is 13. Find their product.
+
+দুটা সংখ্যাৰ যোগফল 25 আৰু সিহঁতৰ পাৰ্থক্য 13। সিহঁতৰ গুণফল নিৰ্ণয় কৰা।
+A) 114
+B) 124
+C) 104
+D) 118
+Ans: A
+
+14. What is the average of the first 50 natural numbers?
+
+প্ৰথম 50 টা স্বাভাৱিক সংখ্যাৰ গড় কিমান?
+A) 25
+B) 25.5
+C) 26
+D) 26.5
+Ans: B
+
+15. What is the average of all even numbers up to 100?
+
+100 লৈকে থকা সকলো যুগ্ম সংখ্যাৰ গড় কিমান?
+A) 50
+B) 50.5
+C) 51
+D) 52
+Ans: C
+
+16. What is the average of all odd numbers up to 100?
+
+100 লৈকে থকা সকলো অযুগ্ম সংখ্যাৰ গড় কিমান?
+A) 49
+B) 49.5
+C) 50
+D) 50.5
+Ans: C
+
+17. If a number x is divided by 289, the remainder is 18. What will be the remainder if the same number is divided by 17?
+
+যদি এটা সংখ্যা x ক 289 ৰে ভাগ কৰিলে অৱশিষ্ট 18 থাকে, তেন্তে একেটা সংখ্যাকে 17 ৰে ভাগ কৰিলে অৱশিষ্ট কিমান হ’ব?
+A) 1
+B) 2
+C) 3
+D) 5
+Ans: A
+
+18. What is the total number of prime factors of (6)^10 * (7)^17 * (11)^27?
+
+(6)^10 * (7)^17 * (11)^27 ৰ মুঠ মৌলিক উৎপাদকৰ সংখ্যা কিমান?
+A) 54
+B) 64
+C) 74
+D) 84
+Ans: B
+
+19. Which of the following is a rational number?
+
+তলৰ কোনটো এটা পৰিমেয় সংখ্যা?
+A) sqrt(2) / √2
+B) sqrt(3) / √3
+C) sqrt(4) / √4
+D) pi / π
+Ans: C
+
+20. Which of the following is an irrational number?
+
+তলৰ কোনটো এটা অপৰিমেয় সংখ্যা?
+A) 22/7 / 22/7
+B) 3.14159... (pi) / 3.14159... (পাই)
+C) 0
+D) 0.666...
+Ans: B
+
+21. Find the value of 1/(1*2) + 1/(2*3) + 1/(3*4) + ... + 1/(99*100).
+
+1/(1*2) + 1/(2*3) + 1/(3*4) + ... + 1/(99*100) ৰ মান নিৰ্ণয় কৰা।
+A) 1/100
+B) 99/100
+C) 100/99
+D) 1
+Ans: B
+
+22. What is the HCF of 2/3, 8/9, 64/81 and 10/27?
+
+2/3, 8/9, 64/81 আৰু 10/27 ৰ গ.সা.গু. (HCF) কিমান?
+A) 2/81
+B) 160/3
+C) 160/81
+D) 2/3
+Ans: A
+
+23. What is the LCM of 2/3, 4/9 and 5/6?
+
+2/3, 4/9 আৰু 5/6 ৰ ল.সা.গু. (LCM) কিমান?
+A) 8/3
+B) 20/3
+C) 10/3
+D) 20/9
+Ans: B
+
+24. If the number 97215*6 is completely divisible by 11, then the digit in place of * is:
+
+যদি 97215*6 সংখ্যাটো 11 ৰে সম্পূৰ্ণৰূপে বিভাজ্য হয়, তেন্তে * ৰ স্থানত থকা অংকটো হ'ল:
+A) 3
+B) 2
+C) 1
+D) 5
+Ans: A
+
+25. What is the simplified value of (0.2 * 0.2 + 0.01 * 0.01) / (0.0401)?
+
+(0.2 * 0.2 + 0.01 * 0.01) / (0.0401) ৰ সৰলীকৃত মান কিমান?
+A) 0.1
+B) 1
+C) 10
+D) 100
+Ans: B

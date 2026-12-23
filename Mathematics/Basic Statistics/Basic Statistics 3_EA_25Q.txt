@@ -1,0 +1,224 @@
+1. Find the mean of the first 10 natural numbers.
+
+প্ৰথম 10 টা স্বাভাৱিক সংখ্যাৰ গড় নিৰ্ণয় কৰক।
+A) 5.0
+B) 5.5
+C) 6.0
+D) 6.5
+Ans: B
+
+2. Find the mode of the dataset: 4, 7, 6, 8, 7, 5, 7, 3, 7.
+
+তালিকাখনৰ বহুলক নিৰ্ণয় কৰক: 4, 7, 6, 8, 7, 5, 7, 3, 7।
+A) 4
+B) 5
+C) 7
+D) 8
+Ans: C
+
+3. Find the median of the numbers: 12, 15, 11, 19, 17, 21, 14.
+
+সংখ্যাকেইটাৰ মধ্যমা নিৰ্ণয় কৰক: 12, 15, 11, 19, 17, 21, 14।
+A) 15
+B) 14
+C) 17
+D) 16
+Ans: A
+
+4. Find the median of the numbers: 8, 10, 15, 12, 18, 20.
+
+সংখ্যাকেইটাৰ মধ্যমা নিৰ্ণয় কৰক: 8, 10, 15, 12, 18, 20।
+A) 13
+B) 13.5
+C) 14
+D) 14.5
+Ans: B
+
+5. What is the empirical relationship between Mean, Median, and Mode?
+
+গড়, মধ্যমা আৰু বহুলকৰ মাজৰ প্ৰায়ে ব্যৱহৃত সম্পৰ্কটো কি?
+A) Mode = 3 Median - 2 Mean / বহুলক = 3 মধ্যমা - 2 গড়
+B) Mode = 2 Median - 3 Mean / বহুলক = 2 মধ্যমা - 3 গড়
+C) Mean = 3 Median - 2 Mode / গড় = 3 মধ্যমা - 2 বহুলক
+D) Median = 3 Mode - 2 Mean / মধ্যমা = 3 বহুলক - 2 গড়
+Ans: A
+
+6. If the mean of a distribution is 25 and the median is 23, find the mode.
+
+যদি এটা বিভাজনৰ গড় 25 আৰু মধ্যমা 23 হয়, তেন্তে বহুলক নিৰ্ণয় কৰক।
+A) 21
+B) 20
+C) 22
+D) 19
+Ans: D
+
+7. Find the range of the data set: 15, 22, 8, 35, 19, 42, 11.
+
+তথ্যৰ ৰাশিটোৰ পৰিসৰ নিৰ্ণয় কৰক: 15, 22, 8, 35, 19, 42, 11।
+A) 34
+B) 35
+C) 32
+D) 30
+Ans: A
+
+8. The algebraic sum of deviations of a set of values from their arithmetic mean is always:
+
+গাণিতিক গড়ৰ পৰা মানসমূহৰ বিচ্যুতিক বাৰাংবাৰতাৰে পূৰণ কৰি পোৱা বিজগণিতীয় যোগফল সদায়:
+A) Positive / ধনাত্মক
+B) Negative / ঋণাত্মক
+C) Zero / শূন্য
+D) One / এক
+Ans: C
+
+9. Find the mean of the first 5 prime numbers.
+
+প্ৰথম 5 টা মৌলিক সংখ্যাৰ গড় নিৰ্ণয় কৰক।
+A) 5.2
+B) 5.6
+C) 5.4
+D) 6.0
+Ans: B
+
+10. If the mean of 5 observations x, x+2, x+4, x+6, x+8 is 11, find x.
+
+যদি 5 টা পৰ্যবেক্ষণ x, x+2, x+4, x+6, x+8 ৰ গড় 11 হয়, তেন্তে x ৰ মান নিৰ্ণয় কৰক।
+A) 7
+B) 6
+C) 8
+D) 9
+Ans: A
+
+11. Variance is the square of which statistical measure?
+
+প্ৰসৰণ (Variance) কোনটো পৰিসাংখ্যিক মাপৰ বৰ্গ?
+A) Mean Deviation / গড় বিচ্যুতি
+B) Range / পৰিসৰ
+C) Standard Deviation / মানক বিচ্যুতি
+D) Mode / বহুলক
+Ans: C
+
+12. If the standard deviation of a dataset is 6, what is its variance?
+
+যদি এটা তথ্য ৰাশিৰ মানক বিচ্যুতি 6 হয়, তেন্তে ইয়াৰ প্ৰসৰণ কিমান?
+A) 12
+B) 18
+C) 24
+D) 36
+Ans: D
+
+13. If the variance of a dataset is 81, what is its standard deviation?
+
+যদি এটা তথ্য ৰাশিৰ প্ৰসৰণ 81 হয়, তেন্তে ইয়াৰ মানক বিচ্যুতি কিমান?
+A) 81
+B) 9
+C) 18
+D) 27
+Ans: B
+
+14. Find the mean of 10, 20, 30, 40, and 50.
+
+10, 20, 30, 40, আৰু 50 ৰ গড় নিৰ্ণয় কৰক।
+A) 30
+B) 25
+C) 35
+D) 40
+Ans: A
+
+15. Which measure of central tendency is affected most by extreme values (outliers)?
+
+অতি চৰম মানৰ (Outliers) দ্বাৰা কেন্দ্ৰীয় প্ৰৱণতাৰ কোনটো মাপ আটাইতকৈ বেছি প্ৰভাৱিত হয়?
+A) Mean / গড়
+B) Median / মধ্যমা
+C) Mode / বহুলক
+D) Range / পৰিসৰ
+Ans: A
+
+16. The mode of a frequency distribution can be obtained graphically from which chart?
+
+বাৰংবাৰতা বিভাজনৰ বহুলক কোনটো লেখ চিত্ৰৰ পৰা ৰেখাচিত্ৰীয়ভাৱে পাব পাৰি?
+A) Histogram / স্তম্ভলেখ
+B) Ogive / অ'জিভ
+C) Frequency polygon / বাৰংবাৰতা বহুভুজ
+D) Pie chart / পাই চিত্ৰ
+Ans: A
+
+17. The middle value of an ordered data set is known as:
+
+ক্ৰমানুসাৰে সজোৱা তথ্য ৰাশিৰ মধ্যবৰ্তী মানটোক কি বোলা হয়?
+A) Mean / গড়
+B) Median / মধ্যমা
+C) Mode / বহুলক
+D) Variance / প্ৰসৰণ
+Ans: B
+
+18. What is the mean of the first 8 whole numbers?
+
+প্ৰথম 8 টা অখণ্ড সংখ্যাৰ (Whole numbers) গড় কিমান?
+A) 3.5
+B) 4.0
+C) 4.5
+D) 3.0
+Ans: A
+
+19. Find the median of the observations: 25, 34, 31, 23, 22, 26, 35, 28, 20, 32.
+
+পৰ্যবেক্ষণসমূহৰ মধ্যমা নিৰ্ণয় কৰক: 25, 34, 31, 23, 22, 26, 35, 28, 20, 32।
+A) 26
+B) 28
+C) 27
+D) 26.5
+Ans: C
+
+20. Coefficient of variation is calculated using which formula?
+
+প্ৰভেদাংক (Coefficient of variation) কোনটো সূত্ৰ ব্যৱহাৰ কৰি গণনা কৰা হয়?
+A) (Standard Deviation / Mean) * 100 / (মানক বিচ্যুতি / গড়) * 100
+B) (Mean / Standard Deviation) * 100 / (গড় / মানক বিচ্যুতি) * 100
+C) (Standard Deviation / Median) * 100 / (মানক বিচ্যুতি / মধ্যমা) * 100
+D) (Variance / Mean) * 100 / (প্ৰসৰণ / গড়) * 100
+Ans: A
+
+21. If the mean of a distribution is 40 and standard deviation is 8, what is the coefficient of variation?
+
+যদি এটা বিভাজনৰ গড় 40 আৰু মানক বিচ্যুতি 8 হয়, তেন্তে প্ৰভেদাংক কিমান?
+A) 15%
+B) 20%
+C) 25%
+D) 30%
+Ans: B
+
+22. The class mark of the class interval 20 - 30 is:
+
+20 - 30 শ্ৰেণী অন্তৰালৰ শ্ৰেণী চিহ্ন (Class mark) কিমান?
+A) 20
+B) 30
+C) 25
+D) 10
+Ans: C
+
+23. The difference between the upper class limit and lower class limit is called:
+
+উচ্চ শ্ৰেণী সীমা আৰু নিম্ন শ্ৰেণী সীমাৰ পাৰ্থক্যক কি বোলা হয়?
+A) Class size / শ্ৰেণী আকাৰ
+B) Class mark / শ্ৰেণী চিহ্ন
+C) Range / পৰিসৰ
+D) Frequency / বাৰংবাৰতা
+Ans: A
+
+24. What is the mode of 2, 3, 4, 5, 6, 7?
+
+2, 3, 4, 5, 6, 7 ৰ বহুলক কিমান?
+A) 2
+B) 4.5
+C) 7
+D) No mode / কোনো বহুলক নাই
+Ans: D
+
+25. Find the mean deviation about mean for the data: 3, 6, 6, 7, 8, 11, 15, 16.
+
+তথ্য ৰাশিটোৰ গড়ৰ সাপেক্ষে গড় বিচ্যুতি নিৰ্ণয় কৰক: 3, 6, 6, 7, 8, 11, 15, 16।
+A) 3.25
+B) 3.75
+C) 4.00
+D) 3.50
+Ans: B
