@@ -125,11 +125,11 @@
     <header>
       <span class="badge">Exam Go</span>
       <h1>Privacy Policy</h1>
-      <p class="meta"><strong>Effective Date:</strong> December 23, 2026 &nbsp;|&nbsp; <strong>Package:</strong> com.all.exam &nbsp;|&nbsp; <strong>Developer:</strong> Susankar Borgohain</p>
+      <p class="meta"><strong>Effective Date:</strong> December 25, 2026 &nbsp;|&nbsp; <strong>Package:</strong> com.all.exam &nbsp;|&nbsp; <strong>Developer:</strong> Susankar Borgohain</p>
     </header>
 
     <p>
-      This Privacy Policy explains how <strong>Exam Go</strong> (“the App”, “we”, “us”, or “our”) collects, uses, stores, and shares information when you use the Android application. By installing or using Exam Go, you agree to the practices described in this policy.
+      This Privacy Policy explains how <strong>Exam Go</strong> (“the App”, “we”, “us”, or “our”) collects, uses, stores, and shares information when you use the free, ad-supported Android application. By installing or using Exam Go, you agree to the practices described in this policy.
     </p>
 
     <h2>1. No Account or Login Required</h2>
@@ -148,9 +148,9 @@
       </thead>
       <tbody>
         <tr>
-          <td><strong>Anonymous Install ID</strong></td>
-          <td>A randomly generated identifier (UUID) created on first launch and stored on your device.</td>
-          <td>Saves and retrieves your exam scores and attempt history across sessions without requiring a login.</td>
+          <td><strong>App-Scoped Device ID (Android ID / SSAID)</strong></td>
+          <td>Your device’s app-scoped Android ID (SSAID), with a randomly generated UUID fallback only if Android ID is unavailable. It is used solely as an internal storage key for Exam Go and is not sent to advertisers.</td>
+          <td>Saves and automatically restores your exam scores across app data clears and reinstalls on the same device without requiring a login.</td>
         </tr>
         <tr>
           <td><strong>Exam Results</strong></td>
@@ -159,27 +159,27 @@
         </tr>
         <tr>
           <td><strong>Question Reports (Optional)</strong></td>
-          <td>Paper name, question number/text, selected issue type, optional text you enter, timestamp, and your anonymous Install ID.</td>
+          <td>Paper name, question number/text, selected issue type, optional text you enter, timestamp, and your app-scoped device ID (or fallback UUID).</td>
           <td>Helps us review and correct errors in questions. Submitted only when you tap Report.</td>
         </tr>
         <tr>
           <td><strong>Local Preferences &amp; Cache</strong></td>
-          <td>Theme, font size, timer/marks defaults, always-on display toggle, pinned exams, dismissed notices, and temporary exam files/images.</td>
-          <td>Keeps your App settings and speeds up exam loading directly on your device.</td>
+          <td>Theme, font size, timer/marks defaults, always-on display toggle, pinned exams, dismissed notices, temporary 5-minute ad-free reward timers, and temporary exam files/images.</td>
+          <td>Keeps your App settings, tracks temporary rewarded ad timers, and speeds up exam loading directly on your device.</td>
         </tr>
         <tr>
-          <td><strong>Device &amp; Usage Data (Third-Party SDKs)</strong></td>
-          <td>App interactions, device model, OS version, crash/diagnostic info, approximate location inferred from IP address, and non-personal app/device identifiers.</td>
-          <td>Collected automatically by Google Firebase and Google AdMob for analytics, notifications, security, and advertising.</td>
+          <td><strong>Device, Advertising &amp; Usage Data (Third-Party SDKs)</strong></td>
+          <td>App interactions, device model, OS version, crash/diagnostic info, approximate location inferred from IP address, and identifiers such as the Android Advertising ID (<code>AD_ID</code>) and app-instance IDs.</td>
+          <td>Collected automatically by Google Firebase and Google AdMob for analytics, notifications, security, fraud prevention, and advertising.</td>
         </tr>
       </tbody>
     </table>
 
     <h2>3. Permissions Used</h2>
     <ul>
-      <li><strong>Internet &amp; Network State:</strong> Required to download exam papers and images, sync scores, load remote configuration and announcements, and display ads.</li>
-      <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Optional permission on Android 13+ used to display app notifications and updates. You can turn this off anytime in Android system settings.</li>
-      <li><strong>Camera (CAMERA):</strong> Used solely on-device if you choose to scan a QR code for pairing with the companion web test screen. Exam Go does not record, store, or upload photos or videos.</li>
+      <li><strong>Internet &amp; Network State:</strong> Required to download exam papers and images, sync exam scores, load remote configuration and announcements, and display ads.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Optional permission on Android 13+ used to display app notifications and updates. You can turn this off anytime in Android system settings.</li>
+      <li><strong>Advertising ID (<code>com.google.android.gms.permission.AD_ID</code>):</strong> Used by Google AdMob and Firebase Analytics for ad serving, ad measurement, analytics, and fraud prevention. You can reset or delete your Advertising ID anytime in Android system settings.</li>
     </ul>
 
     <h2>4. Third-Party Services</h2>
@@ -188,15 +188,15 @@
     </p>
     <ul>
       <li>
-        <strong>Google Firebase (Realtime Database, Cloud Firestore, Cloud Messaging, Analytics):</strong> Used to store anonymous exam results, deliver global notices and remote settings (including ad visibility flags), manage optional QR pairing sessions, and collect aggregated app usage analytics.
+        <strong>Google Firebase (Realtime Database, Cloud Messaging, Analytics):</strong> Used to store anonymous exam results linked to your app-scoped device ID, store user-submitted question reports, deliver global announcements and remote settings (including ad visibility flags), and collect aggregated app usage analytics.
         <br /><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a>
       </li>
       <li>
-        <strong>Google AdMob:</strong> Used to display banner, rewarded, rewarded interstitial, and interstitial advertisements inside the App. AdMob may process device data, IP address (for approximate location), ad interaction events, diagnostic data, and non-personal identifiers to serve and measure ads and prevent fraud. Note that Exam Go currently disables the Android Advertising ID permission (<code>com.google.android.gms.permission.AD_ID</code>).
+        <strong>Google AdMob:</strong> Used to display banner, rewarded, rewarded interstitial, and interstitial advertisements inside the App. AdMob may process device data, IP address (for approximate location), ad interaction events, diagnostic data, and the Android Advertising ID (<code>AD_ID</code>) to serve and measure ads and prevent fraud.
         <br /><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Apps</a> &nbsp;|&nbsp; <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
       </li>
       <li>
-        <strong>Google Play Services &amp; Billing:</strong> Used for app integrity, optional in-app review prompts, and—where offered—processing optional ad-free subscriptions. Payment details are handled exclusively by Google Play; Exam Go never receives or stores your card, UPI, or bank details.
+        <strong>Google Play Services:</strong> Used for app integrity and optional in-app review prompts.
         <br /><a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a>
       </li>
       <li>
@@ -207,6 +207,7 @@
     <h2>5. How We Use Information</h2>
     <ul>
       <li>Deliver, operate, and improve mock tests, exam papers, and scoring features.</li>
+      <li>Restore your previous exam attempts on the same device without requiring login.</li>
       <li>Maintain user-selected preferences (theme, font size, marking scheme, and temporary ad-free reward timers).</li>
       <li>Fix reported question errors and technical bugs.</li>
       <li>Serve advertisements and enforce abuse prevention and security.</li>
@@ -216,11 +217,11 @@
 
     <h2>6. Data Retention &amp; Deletion</h2>
     <p>
-      Because Exam Go does not use accounts, your stored exam history is linked only to your random Install ID:
+      Because Exam Go operates without user accounts, your exam history is linked to your device’s app-scoped Android ID (SSAID) (or a local UUID fallback if SSAID is unavailable):
     </p>
     <ul>
-      <li><strong>On your device:</strong> Uninstalling Exam Go or clearing the App’s storage in Android Settings removes all local preferences, cached exam files, and your local Install ID.</li>
-      <li><strong>On Firebase servers:</strong> Once your local Install ID is cleared or uninstalled, the server-side record is no longer linked to your device. If you would like server-side exam result entries associated with your Install ID deleted or have any privacy requests, contact us at <a href="mailto:srstore.support@gmail.com">srstore.support@gmail.com</a>.</li>
+      <li><strong>On your device:</strong> Uninstalling Exam Go or clearing the App’s storage in Android Settings removes all local preferences, cached exam files, ad-free reward timers, and any local fallback UUID.</li>
+      <li><strong>On Firebase servers:</strong> Because Android’s app-scoped Android ID typically remains the same after clearing app storage or reinstalling on the same device (with the same app signing key and Android user profile), your saved exam results may automatically reappear when you reopen Exam Go. Switching to a new device or performing a factory reset typically generates a new ID, unlinking old entries. To request deletion of server-side exam result entries or question reports, contact us at <a href="mailto:srstore.support@gmail.com">srstore.support@gmail.com</a>.</li>
     </ul>
 
     <h2>7. Data Security</h2>
@@ -236,8 +237,8 @@
     <h2>9. Your Choices &amp; Rights</h2>
     <ul>
       <li>You can opt out of notifications anytime in Android device settings.</li>
-      <li>You can revoke camera permission anytime in Android device settings.</li>
-      <li>You can reset or clear local app data anytime via <strong>Settings → Apps → Exam Go → Storage</strong>.</li>
+      <li>You can reset or delete your Advertising ID and adjust ad personalization preferences anytime in Android device settings (typically under <strong>Settings → Google → Ads</strong> or <strong>Settings → Privacy → Ads</strong>).</li>
+      <li>You can clear local app data anytime via <strong>Settings → Apps → Exam Go → Storage</strong> (note that server-side exam results tied to your device’s SSAID may reload on reopening).</li>
       <li>Depending on your region (including under India’s Digital Personal Data Protection Act, where applicable), you may contact us to request access, correction, or deletion of information you have submitted to us.</li>
     </ul>
 
